@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Calendar</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="calendar-container">
+      <div class="calendar">
+        <div class="calendar-header">
+          <button class="nav-btn prev-btn" id="prevBtn">&laquo;</button>
+          <h2 class="month-year" id="monthYear"></h2>
+          <button class="nav-btn next-btn" id="nextBtn">&raquo;</button>
+        </div>
+
+        <div class="weekdays">
+          <div class="weekday">Sun</div>
+          <div class="weekday">Mon</div>
+          <div class="weekday">Tue</div>
+          <div class="weekday">Wed</div>
+          <div class="weekday">Thu</div>
+          <div class="weekday">Fri</div>
+          <div class="weekday">Sat</div>
+        </div>
+
+        <div class="days" id="daysContainer"></div>
+
+        <div class="today-btn-container">
+          <button class="today-btn" id="todayBtn">Today</button>
+        </div>
+      </div>
+
+      <div class="selected-date-info">
+        <h3>Selected Date</h3>
+        <p id="selectedDateDisplay">Click on a date</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
